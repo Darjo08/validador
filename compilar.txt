@@ -1,0 +1,1 @@
+pyinstaller --add-data "icons;icons" --icon=icons/app_icon.ico --name "Validador 4.2.3" --onefile --noconsole  "validador.py"
